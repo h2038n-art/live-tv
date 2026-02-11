@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "last_update": "2025-02-11",
+  "app_enabled": true,
+  "categories": [
+    {
+      "id": "bein_sports",
+      "name": "beiN Sports بريميوم",
+      "channels": [
+        {
+          "name": "beiN Sports 1 HD",
+          "url": "http://your-server.com/bein1.m3u8"
+        },
+        {
+          "name": "beiN Sports 2 HD",
+          "url": "http://your-server.com/bein2.m3u8"
+        },
+        {
+          "name": "beiN Sports 3 HD",
+          "url": "http://your-server.com/bein3.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "kas",
+      "name": "قنوات الكأس",
+      "channels": [
+        {
+          "name": "الكأس 1",
+          "url": "http://your-server.com/kas1.m3u8"
+        },
+        {
+          "name": "الكأس 2",
+          "url": "http://your-server.com/kas2.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "yemen",
+      "name": "قنوات يمنية",
+      "channels": [
+        {
+          "name": "يمن شباب",
+          "url": "http://your-server.com/yemen1.m3u8"
+        },
+        {
+          "name": "السعيدة",
+          "url": "http://your-server.com/yemen2.m3u8"
+        }
+      ]
+    }
+  ]
+}
